@@ -5,7 +5,7 @@ A custom-JavaScript add-on for the **[LNReader](https://github.com/LNReader/lnre
 ![status](https://img.shields.io/badge/status-active-brightgreen) ![platform](https://img.shields.io/badge/platform-LNReader%20(Android)-blue) ![language](https://img.shields.io/badge/language-JavaScript-yellow) ![license](https://img.shields.io/badge/license-GPL--2.0%2B-lightgrey)
 
 <p align="center">
-  <img src="screenshot.jpg" alt="LNReader Arabic Helper in action: colored names and emotions, word translation, and context-aware meaning" width="360">
+  <img src="../../screenshot.jpg" alt="LNReader Arabic Helper in action: colored names and emotions, word translation, and context-aware meaning" width="360">
 </p>
 
 <p align="center"><em>Long-press a word to see its Arabic translation, all meanings, and the one that best fits the sentence (marked with ✓). Names, emotions and titles are color-highlighted automatically.</em></p>
