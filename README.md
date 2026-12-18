@@ -14,6 +14,10 @@ A single custom-JS file for the LNReader app: colors character names, custom fon
 
 ## Choose the language
 
+<p align="center">
+  <img src="screenshot-language.jpg" alt="Language tab: choose the translation language" width="360">
+</p>
+
 Gear → **Language**: set *Translate to* and *Novel language* (leave it on Auto-detect unless it guesses wrong). The choice is saved on the device automatically.
 
 ## Keep your settings in the code (recommended)
