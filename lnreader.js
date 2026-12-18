@@ -8,8 +8,8 @@
    PRESET holds your choices (language "tl" = translate to, "sl" = novel language, fonts, colors, bars...).
    USER_PRESET holds your names, colors and word edits. Both are also kept on the device automatically.
    ========================================================================================== */
-var PRESET = {"tl":"ar","sl":"auto","junkEdge":false,"hold":300,"ghide":true,"f12":1,"fside":90,"fgap":4,"hideTb":false};
-var USER_PRESET = {"terms":{"Lala":"characters","Eiji-kun":"characters","Future Sight":"skills","obscene":"sexual","possessive":"emotion","painful":"emotion","Eiji-chan":"characters","Sona-chan":"characters"},"block":{"groaned":1,"get":1,"don":1,"panting":1},"custom":{},"keep":{"\"Nice to meet you. As I said before, I'm Yuki Nonaka, student of class 2C.\" <Span hidden> You are reading on novelping.com, the official source.":1},"rep":[],"del":["Replace \"a\" with \"a\" and search in your browser."],"palette":["#FF6B6B","#FFD93D","#6BCB77","#4D96FF","#C77DFF","#FF9F43","#2EC4B6","#F78FB3"]};
+var PRESET = {"tl":"ar","sl":"auto"};
+var USER_PRESET = {"terms":{},"block":{},"custom":{},"keep":{},"rep":[],"del":[]};
 /* ============================ END OF MY SETTINGS ============================ */
 (function lnrMain() {
   /* if the code runs before the page is ready (no body / head / chapter yet) wait and retry instead of failing until the next refresh */
@@ -65,10 +65,10 @@ var USER_PRESET = {"terms":{"Lala":"characters","Eiji-kun":"characters","Future 
 
   // Your manual dictionary: highest priority, works with any language (English / Chinese / Japanese / Korean)
   var GLOSSARY = {
-    characters: ['Sona', 'Diodora', 'Eiji', 'Michael', 'Baraqiel'],
-    locations: ['Underworld'],
+    characters: [],
+    locations: [],
     skills: [],
-    orgs: ['Peace Treaty'],
+    orgs: [],
     arc: []   // auto-detected by patterns (no fixed names)
   };
   // Fixed Arabic for story terms (edit freely): the English term is replaced before translation
@@ -1045,7 +1045,7 @@ var USER_PRESET = {"terms":{"Lala":"characters","Eiji-kun":"characters","Future 
     var nameIn = null;
     if (withName) {
       nameIn = document.createElement('input');
-      nameIn.type = 'text'; nameIn.maxLength = 24; nameIn.placeholder = 'Color name (optional, e.g. Sona)'; nameIn.style.cssText = inCss;
+      nameIn.type = 'text'; nameIn.maxLength = 24; nameIn.placeholder = 'Color name (optional)'; nameIn.style.cssText = inCss;
     }
     function upd() {
       var hex = typed || hslToHex(+hs.value, +ss.value, +ls.value);

@@ -28,9 +28,16 @@ This keeps your language, colors, font and word edits even if the app clears its
 
 ## Notes
 
-- Translation is online only (Google endpoints, with MyMemory as a backup). Translations you have already seen are cached on the device.
+- Translation is online only. It uses free, unofficial web endpoints (Google, with MyMemory as a backup), so it can slow down, be rate-limited or stop working at any time, and quality differs per language. Translations you have already seen are cached on the device.
+- This is an experimental, community project. It is not affiliated with LNReader.
 - The embedded font is SoftHand Regular, licensed under the SIL OFL 1.1 (see `OFL.txt`). The font files are also in this repo.
 - The repo license is GPL-2.0 (see `LICENSE`); the old offline dictionary data lives only in `legacy/offline-ar`.
+
+---
+
+## Report a problem
+
+Open an [issue](../../issues) and include: your language pair (translate to / novel language), what you did, what you expected, and what happened (a screenshot helps). Please do not paste your whole code; the version is written on the first line of `lnreader.js`.
 
 ---
 
