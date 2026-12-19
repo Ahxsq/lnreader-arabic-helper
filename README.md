@@ -8,9 +8,14 @@ A single custom-JS file for the LNReader app: colors character names, custom fon
 
 ## Install
 
-1. Open `lnreader.js` and copy **all** of it.
-2. Paste it into the app's custom JS field (replace the old code if there is any).
-3. Open a chapter: a gear icon appears. Long-press a word to translate it.
+You do not need to copy or paste any code: the app can load a JS file directly.
+
+1. Download **`lnreader.js`**: open the [latest release](../../releases/latest) and tap `lnreader.js` under *Assets* (or open the file in this repo and use the download button).
+2. In the LNReader app open **Settings** (the reader settings) and look for **Custom code** / **Custom JS**. If you do not see it, it is under **Advanced**.
+3. Choose the file `lnreader.js` (or paste its contents if your version of the app only has a text box).
+4. Open any chapter: a gear button appears on the right edge of the screen. Tap it for the settings panel, and long-press a word to translate it.
+
+The exact menu names can differ a little between app versions, but it is always the reader's custom JS option.
 
 ## Choose the language
 
@@ -47,6 +52,8 @@ Open an [issue](../../issues) and include: your language pair (translate to / no
 
 ## بالعربي (مختصر)
 
-ملف واحد بس (`lnreader.js`): انسخه كله والصقه في خانة Custom JS في التطبيق. من ⚙ ثم Language اختار لغة الترجمة. عشان إعداداتك تفضل محفوظة حتى لو التطبيق مسح بياناته: اضغط **Copy settings as code** وبدّل بيه السطرين اللي في أول الملف جوه صندوق MY SETTINGS.
+**التثبيت:** نزّل ملف `lnreader.js` من آخر release (قسم Assets)، وفي تطبيق LNReader افتح **الإعدادات** ثم **Custom code** (ولو مش موجودة هتلاقيها في **Advanced**) واختار الملف. مش محتاج تنسخ الكود وتلزقه.
+
+بعدها افتح أي فصل: هيظهر زرار ⚙ على الحافة، ومنه تبويب **Language** تختار لغة الترجمة. لو عايز إعداداتك تفضل محفوظة حتى لو التطبيق مسح بياناته: اضغط **Copy settings as code** وبدّل بيه السطرين اللي في أول الملف جوه صندوق MY SETTINGS.
 
 النسخة القديمة (القاموس الأوفلاين العربي) موجودة في `legacy/offline-ar`.
