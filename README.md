@@ -1,59 +1,64 @@
-# LNReader Reading & Translation Helper
+# LNReader Custom Reader — v17
 
-![screenshot](screenshot.jpg)
+Custom JavaScript for the LNReader app: a cleaner reading screen, a glass bottom bar, tap-to-translate and offline word levels.
 
-A single custom-JS file for the LNReader app: colors character names, custom font, a selection bar with **online translation into any language** (133 languages), word meanings, a footer bar and a settings panel.
+## What’s new in v17
 
-> v16 is one file and needs no dictionary parts. The old multi-part version with the offline Arabic dictionary is kept in [`legacy/offline-ar`](legacy/offline-ar) (tag `v14-offline-dictionary`).
+- **Offline word level (A1–C2):** translating a single word now shows its level. The level data is stored in the script, so it needs no internet. Translation itself is online.
+- **Side settings button hidden:** open the settings by tapping the glass bar at the bottom.
+- **Customizable bottom bar in full-screen mode:** change when it shows and how it looks.
+- **New gestures:** **double-tap** a word to translate it instantly. **Long-press** to show the app’s original reader menus.
 
-## Install
+## Translation
 
-You do not need to copy or paste any code: the app can load a JS file directly.
+![Translation panel](screenshots/translation.jpg)
 
-1. Download **`lnreader.js`**: open the [latest release](../../releases/latest) and tap `lnreader.js` under *Assets* (or open the file in this repo and use the download button).
-2. In the LNReader app open **Settings** (the reader settings) and look for **Custom code** / **Custom JS**. If you do not see it, it is under **Advanced**.
-3. Choose the file `lnreader.js` (or paste its contents if your version of the app only has a text box).
-4. Open any chapter: a gear button appears on the right edge of the screen. Tap it for the settings panel, and long-press a word to translate it.
+1. The double-tapped word, highlighted in the text.
+2. Offline word level badge.
+3. Online status dot.
+4. **Translate**, **Color** and **Edit** actions.
+5. Meanings grouped by part of speech (French in this example).
+6. Best meaning of the word in this sentence.
+7. Translate again, translate the whole paragraph, or listen to the word or paragraph.
 
-The exact menu names can differ a little between app versions, but it is always the reader's custom JS option.
+The **Translate bar** settings tab controls auto-hide and its delay, theme, font, size, opacity and the online dot.
 
-## Choose the language
+## Bottom glass bar
 
-<p align="center">
-  <img src="screenshot-language.jpg" alt="Language tab: choose the translation language" width="360">
-</p>
+![Bottom bar](screenshots/bottom-bar.jpg)
 
-Gear → **Language**: set *Translate to* and *Novel language* (leave it on Auto-detect unless it guesses wrong). The choice is saved on the device automatically.
+1. A small glass capsule showing battery, clock and chapter progress. Tap it to open the settings.
 
-## Keep your settings in the code (recommended)
+- Fits its content instead of stretching across the screen.
+- Follows the light or dark theme when the frame color is **Auto**.
+- **Smart hide** (on by default): shows when you scroll up, and hides while you read.
+- The reading-time counter is off by default.
 
-The very first thing in `lnreader.js` is the **MY SETTINGS** box (`var PRESET` and `var USER_PRESET`).
+## Bar settings
 
-1. In the app: gear → Language (or Dictionary) → **Copy settings as code**.
-2. In the file: replace the two lines inside the MY SETTINGS box with what you copied.
-3. Do not change anything else.
+![Bar settings](screenshots/settings.jpg)
 
-This keeps your language, colors, font and word edits even if the app clears its data.
+1. **Frame color:** Auto, Black, Gray or White.
+2. **Glass blur** and **side padding**.
+3. **Smart hide** on or off.
+4. **Open settings by tapping the bar**, which hides the ⚙ button.
+5. Move the bar to the top, hide single items, or hide the whole bar.
 
-## Notes
+Opening the settings first shows a short menu (font size, background strength, glass blur). **المزيد** (“More”) opens all the tabs.
 
-- Translation is online only. It uses free, unofficial web endpoints (Google, with MyMemory as a backup), so it can slow down, be rate-limited or stop working at any time, and quality differs per language. Translations you have already seen are cached on the device.
-- This is an experimental, community project. It is not affiliated with LNReader.
-- The embedded font is SoftHand Regular, licensed under the SIL OFL 1.1 (see `OFL.txt`). The font files are also in this repo.
-- The repo license is GPL-2.0 (see `LICENSE`); the old offline dictionary data lives only in `legacy/offline-ar`.
+## Also changed
 
----
+- **Listen** reads the word or paragraph with Google’s online voice. It needs internet; the offline voice was removed.
+- Online translation into any language in the built-in list (**Language** tab). The default is Arabic.
+- Word coloring is off by default. It can be turned on in **Colors**, with a lock for each category.
+- Optional colored underline for words above your level (off by default).
+- Smaller minimum font size and item spacing for the bar.
+- **Softhand** reading font.
+- Removed the **Chapter** tab and the built-in term dictionary.
 
-## Report a problem
+## Installation
 
-Open an [issue](../../issues) and include: your language pair (translate to / novel language), what you did, what you expected, and what happened (a screenshot helps). Please do not paste your whole code; the version is written on the first line of `lnreader.js`.
-
----
-
-## بالعربي (مختصر)
-
-**التثبيت:** نزّل ملف `lnreader.js` من آخر release (قسم Assets)، وفي تطبيق LNReader افتح **الإعدادات** ثم **Custom code** (ولو مش موجودة هتلاقيها في **Advanced**) واختار الملف. مش محتاج تنسخ الكود وتلزقه.
-
-بعدها افتح أي فصل: هيظهر زرار ⚙ على الحافة، ومنه تبويب **Language** تختار لغة الترجمة. لو عايز إعداداتك تفضل محفوظة حتى لو التطبيق مسح بياناته: اضغط **Copy settings as code** وبدّل بيه السطرين اللي في أول الملف جوه صندوق MY SETTINGS.
-
-النسخة القديمة (القاموس الأوفلاين العربي) موجودة في `legacy/offline-ar`.
+1. In LNReader, open the reader’s custom JavaScript setting.
+2. Paste `lnreader-1-levels.js` first.
+3. Paste `v17-Main.js` after it.
+4. Reopen the chapter.
