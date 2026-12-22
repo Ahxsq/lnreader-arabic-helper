@@ -1,6 +1,7 @@
-# LNReader Custom Reader — v17
+# LNReader Helper — v17
 
 Custom JavaScript for the LNReader app: a cleaner reading screen, a glass bottom bar, tap-to-translate and offline word levels.
+
 
 ## What’s new in v17
 
@@ -58,7 +59,11 @@ Opening the settings first shows a short menu (font size, background strength, g
 
 ## Installation
 
-1. In LNReader, open the reader’s custom JavaScript setting.
-2. Paste `lnreader-1-levels.js` first.
-3. Paste `v17-Main.js` after it.
+1. In LNReader, open the reader’s **Custom JavaScript** setting.
+2. Paste `lnreader-v17-1-levels.js` first.
+3. Paste `lnreader-v17-2-Main.js` after it.
 4. Reopen the chapter.
+
+## Support
+
+If you find this script useful, consider giving the repo a **Star**! Bug reports and feature requests are welcome in the **Issues** tab.
